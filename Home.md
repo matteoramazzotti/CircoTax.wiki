@@ -11,6 +11,4 @@ Welcome to the CircoTax wiki!
 
 	- [CircoTax_custom()](https://github.com/matteoramazzotti/CircoTax/wiki/Usage#circoTax_custom)
 
-	- [CircoTax_DESeq2()](https://github.com/matteoramazzotti/CircoTax/wiki/Usage#circoTax_deseq2)
-
-	- [CircoTax_ALDEx2()](https://github.com/matteoramazzotti/CircoTax/wiki/Usage#circoTax_aldex2)
+	- [CircoTax_DESeq2() and CircoTax_ALDEx2()](https://github.com/matteoramazzotti/CircoTax/wiki/Usage#circotax_deseq2-and-circotax_aldex2)
