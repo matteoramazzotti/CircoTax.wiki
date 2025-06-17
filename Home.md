@@ -1,4 +1,4 @@
 Welcome to the CircoTax wiki!
 
 
-[Go to section](#introduction)
+[Introduction](https://github.com/matteoramazzotti/CircoTax/wiki/Introduction)
