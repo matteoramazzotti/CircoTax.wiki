@@ -7,7 +7,7 @@
 ```
 
 <p align="center">
-	<img src="docs/img/CircoTax_plot_default.png" width="50%"  title="CircoTax Plot obtained from a complete taxonomy matrix.">
+	<img src="https://github.com/matteoramazzotti/CircoTax/blob/main/docs/img/CircoTax_plot_default.png" width="50%"  title="CircoTax Plot obtained from a complete taxonomy matrix.">
 </p>
 
 
@@ -42,7 +42,7 @@ The "CircoTax_custom" function allows to plot a CircoTax from an R data.frame co
 ```
 
 <p align="center">
-	<img src="docs/img/CircoRax_plot_custom.png" width="49%"  title="CircoTax Plot obtained from a custom R data.frame composed of three columns, namely taxon name, taxonomic rank name and value to display (e.g. FC).">
+	<img src="https://github.com/matteoramazzotti/CircoTax/blob/main/docs/img/CircoRax_plot_custom.png" width="49%"  title="CircoTax Plot obtained from a custom R data.frame composed of three columns, namely taxon name, taxonomic rank name and value to display (e.g. FC).">
 </p>
 
 An input example is included in the file *example_custom.txt*, which was used for the above CircoTax plot:
@@ -76,6 +76,6 @@ An input example is included in the file *example_custom.txt*, which was used fo
 The above code is performed taking a *phyloseq* object named *data.RData* obtained by [*Elena Niccolai et al.*](https://doi.org/10.1186/s13293-023-00523-w) and results in the following CircoTax plot and boxplot:
 
 <p align="center">
-	<img src="docs/img/CircoTax_plot_DESeq2.png" width="49%"  title="CircoTax Plot obtained using CircoTax_DESeq2()">
-	<img src="docs/img/DESeq2_Boxplot.png" width="49%" title="CircoTax BoxPlot obtained using CircoTax_DESeq2()">
+	<img src="https://github.com/matteoramazzotti/CircoTax/blob/main/docs/img/CircoTax_plot_DESeq2.png" width="49%"  title="CircoTax Plot obtained using CircoTax_DESeq2()">
+	<img src="https://github.com/matteoramazzotti/CircoTax/blob/main/docs/img/DESeq2_Boxplot.png" width="49%" title="CircoTax BoxPlot obtained using CircoTax_DESeq2()">
 </p>
