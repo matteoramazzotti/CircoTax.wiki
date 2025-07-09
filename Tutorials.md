@@ -44,7 +44,7 @@ The "CircoTax_custom" function allows to plot a CircoTax from an R data.frame co
 ```
 
 <p align="center">
-	<img src="https://github.com/matteoramazzotti/CircoTax/blob/main/docs/img/CircoRax_plot_custom.png" width="49%"  title="CircoTax Plot obtained from a custom R data.frame composed of three columns, namely taxon name, taxonomic rank name and value to display (e.g. FC).">
+	<img src="https://github.com/matteoramazzotti/CircoTax/blob/main/docs/img/CircoTax_plot_custom.png" width="49%"  title="CircoTax Plot obtained from a custom R data.frame composed of three columns, namely taxon name, taxonomic rank name and value to display (e.g. FC).">
 </p>
 
 An input example is included in the file *example_custom.txt*, which was used for the above CircoTax plot:
