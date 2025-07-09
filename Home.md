@@ -9,9 +9,7 @@ Welcome to the CircoTax wiki!
 
 	- [CircoTax()](https://github.com/matteoramazzotti/CircoTax/wiki/Usage#circoTax)
 
-	- [CircoTax_custom()](https://github.com/matteoramazzotti/CircoTax/wiki/Usage#circoTax_custom)
-
-	- [CircoTax_DESeq2() and CircoTax_ALDEx2()](https://github.com/matteoramazzotti/CircoTax/wiki/Usage#circotax_deseq2-and-circotax_aldex2)
+	- [CircoTaxAutoDA()](https://github.com/matteoramazzotti/CircoTax/wiki/Usage#circotaxautoda)
 
 - [Tutorials](https://github.com/matteoramazzotti/CircoTax/wiki/Tutorials)
 	- [How to plot a CircoTax using a complete taxonomy matrix](https://github.com/matteoramazzotti/CircoTax/wiki/Tutorials#How-to-plot-a-CircoTax-using-a-complete-taxonomy-matrix)
