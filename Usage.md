@@ -16,7 +16,7 @@ By using *devtools*, dependencies should be installed automatically but if error
 	if (!require("BiocManager", quietly = TRUE))
 			install.packages("BiocManager")
 
-	install.packages(c("ggh4x","ggplot2","ashr","stringi","stats","grid"))
+	install.packages(c("ggh4x","ggplot2","ashr","stringi","stats","grid","ragg"))
 	BiocManager::install("phyloseq")
 	BiocManager::install("ALDEx2")
 	BiocManager::install("apeglm")
