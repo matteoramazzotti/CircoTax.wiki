@@ -40,6 +40,12 @@ CircoTax and the related functions have been tested using *R 4.3*, *ggplot2 3.4.
 		sort = "rank",
 		collapse_rank = FALSE,
 		size_taxon_circo = 4,
+		rank_ann_size = 4.5,
+		legend_height = 50,
+		legend_width = 18,
+		legend_title_size = 15,
+		legend_text_size = 10,
+		output_name = "CircoTax_plot",
 		image_dim = 4000,
 		save_path = "./",
 		save_format = "png"
@@ -87,8 +93,12 @@ Moreover, the following arguments can be specified:
 - **collapse_ranks**: Boolean to use only Ranks represented in the table. Default: **TRUE**
 - **ramp**: Character vector to represent a color gradient for the log2FC scale of values, from min to max. Default: Defaults to **c("blue","white","orange")**
 - **size_taxon_circo**: Size of plot annotation for the taxonomic IDs. Default: **4**
+- **legend_height**: Height for legend bar (in pt). Default: **50**
+- **legend_width**: Width for legend bar (in pt). Default: **18**
+- **legend_title_size**: Legend title text size (in pt). Default: **15**
+- **legend_text_size**: Legend scale text size (in pt) Default: **10**
 - **save_path**: Save path for plot image. Default: **NULL**
-- **save_format** **"png"** or **"pdf"**. Default: **"png"**
+- **save_format** **"png"** or **"tiff"** or **"jpeg"**. Default: **"png"**
 - **image_dim**: Pixel value for height and width of the plot.  Default: **4000**
 
 
@@ -133,22 +143,22 @@ CircoTax(df)
 The following settings are also available to customize the analysis:
 
 - **design**: Statistical design (within the limits of *DESeq2* or *ALDEx2*) on which the analysis is conducted. Its input has to be a vector of a single character (a string), for example, design='~ Gender+Condition'.
-- **p_value**: p-value threshold (after the multiple test adjustment) to consider a result as significant. It defaults to 0.05
-- **p_adjustment**: Multiple test adjustment by adjusting (penalize) each p-value. The possible inputs are "BH" (Benjamini-Hochberg) and "holm" (Holm). It defaults to "BH".
-- **remove_redundants**: Enable the automatic removal of redundant results (e.g. result repeated also in higher taxonomic levels being the only observation in that taxonomic clade). It defaults to TRUE.
+- **p_value**: p-value threshold (after the multiple test adjustment) to consider a result as significant. It defaults to **0**.05
+- **p_adjustment**: Multiple test adjustment by adjusting (penalize) each p-value. The possible inputs are **"BH"** (Benjamini-Hochberg) and **"holm"** (Holm). It defaults to **"BH"**.
+- **remove_redundants**: Enable the automatic removal of redundant results (e.g. result repeated also in higher taxonomic levels being the only observation in that taxonomic clade). It defaults to **TRUE**.
 - **remove_results**: Results which have not been displayed. Its input has to be a vector whose characters are the bacteria name to remove. It defaults to an empty vector.
 - **taxout**: Taxonomic level to exclude. Its input has to be a vector whose characters are the taxonomic level to remove. It defaults to an empty vector.
 
 Some additional arguments are exclusive to the *DESeq2* mode:
 
 - **lfc**: Log fold change threshold. It defaults to 1.
-- **lfc_shrink_method**: Shrinkage method of the log fold change. The possible inputs are "none", "apeglm" and "ashr". It defaults to None.
-- **B**: *DESeq2* base-mean threshold (mean after *DESeq2* values transformation) under which exclude results. It defaults to 50.
+- **lfc_shrink_method**: Shrinkage method of the log fold change. The possible inputs are **"none"**, **"apeglm"** and **"ashr"**. It defaults to **"none"**.
+- **B**: *DESeq2* base-mean threshold (mean after *DESeq2* values transformation) under which exclude results. It defaults to **50**.
 
 Some additional arguments are exclusive to the *ALDEx2* mode:
 
-- **eff_size**: *ALDEx2* effect size threshold under which exclude results. It defaults to 0.
-- **MCS**: Monte-Carlo samples to generate during ALDEx2 computations. It defaults to 128.
+- **eff_size**: *ALDEx2* effect size threshold under which exclude results. It defaults to **0**.
+- **MCS**: Monte-Carlo samples to generate during ALDEx2 computations. It defaults to **128**.
 
 
 Proving both algorithms through the respective functions, the user has the opportunity to choose the approach which he considers more suitable for the analysed data.
