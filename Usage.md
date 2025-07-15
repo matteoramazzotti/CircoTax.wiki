@@ -8,7 +8,7 @@ To install with *devtools* :
 	install_github("matteoramazzotti/CircoTax")
 ```
 
-R libraries *ggplot2*, *ggh4x*, *stringi*, *grid* and *stats* are two main dependencies and hence are required by all functions, while function *CircoTaxAutoDA()* further requires *phyloseq*, *apeglm*, *ashr* and *ALDEx2*. 
+R libraries *ggplot2*, *ggh4x*, *stringi*, *grid* and *stats* are two main dependencies and hence are required by all functions, while function *CircoTaxAutoDA()* further requires *phyloseq*, *apeglm*, *ashr*, *ALDEx2* and DESeq2. 
 
 By using *devtools*, dependencies should be installed automatically but if errors occur you can try this from an R prompt:
 
@@ -19,6 +19,7 @@ By using *devtools*, dependencies should be installed automatically but if error
 	install.packages(c("ggh4x","ggplot2","ashr","stringi","stats","grid","ragg"))
 	BiocManager::install("phyloseq")
 	BiocManager::install("ALDEx2")
+	BiocManager::install("DESeq2")
 	BiocManager::install("apeglm")
 ```
 
