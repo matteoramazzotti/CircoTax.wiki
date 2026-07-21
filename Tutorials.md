@@ -75,7 +75,7 @@ CircoTax can also plot p-values as colored crown arcs:
 ```
 
 <p align="center">
-	<img src="docs/img/CircoTax_plot_pval.png" width="49%"  title="CircoTax Plot with p-values represented as grey-scaled crown arcs.">
+	<img src="https://github.com/matteoramazzotti/CircoTax/blob/main/docs/img/CircoTax_plot_pval.png" width="49%"  title="CircoTax Plot with p-values represented as grey-scaled crown arcs.">
 </p>
 
 An input example is included in the file [*circotax_example_3*](https://raw.githubusercontent.com/matteoramazzotti/CircoTax/refs/heads/main/inst/extdata/circotax_example_3.txt): 
