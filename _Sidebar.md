@@ -3,7 +3,6 @@
 * **Getting Started**
   * [Introduction](https://github.com/matteoramazzotti/CircoTax/wiki/Introduction)
   * [Installation](https://github.com/matteoramazzotti/CircoTax/wiki/Usage#installation)
-  * [Basic Usage](https://github.com/matteoramazzotti/CircoTax/wiki/Usage)
 
 ---
 
