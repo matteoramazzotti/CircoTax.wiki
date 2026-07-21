@@ -34,21 +34,28 @@ CircoTax and the related functions have been tested using *R 4.3*, *ggplot2 3.4.
 	CircoTax(
 		data,
 		title = "CircoTax plot",
-		tax_col = 2:7,
-		fc_col = 1,
+		tax_col = 2:length(colnames(data)),
+		fc_col = ifelse(length(tax_col)>1,1,3),
+		pval_col = NA,
 		names = 1,
 		ramp = c("orange","white","blue"),
-		sort = "rank",
+		ramp2 = c("red","blue"),
+		fill_text = "log2FC",
+		fill_text2 = "-log10padj",
+		sort = c("rank","no","fc","absfc","pval","alpha","alpharank"),
+		rank_vector = c("Domain","Phylum","Class","Order","Family","Genus","Species"),
+		decrease_order = FALSE,
 		collapse_rank = FALSE,
 		size_taxon_circo = 4,
 		rank_ann_size = 4.5,
+		crown_height = 0.2,
 		legend_height = 50,
 		legend_width = 18,
 		legend_title_size = 15,
 		legend_text_size = 10,
 		output_name = "CircoTax_plot",
 		image_dim = 4000,
-		save_path = "./",
+		save_path = NULL,,
 		save_format = "png"
 	)
 ```
@@ -86,14 +93,18 @@ Main arguments:
 
 Moreover, the following arguments can be specified:
 
+- **pval_col** Column index holding p-values to be represented as colored crown arcs. Default: NA
 - **title**: Title to display on the top of the plot. Default: **CircoTax plot**.
 - **fill_text**: Text to display above the color legend.
+- **fill_text2** Text to display above the crown color legend. Default: -log10padj
 - **sort**: Sorting logic: **"no"** (no sorting), **"rank"** (by taxonomic rank), **"fc"** (by fold change), **"absfc"** (by absolute fold change), **"alpha"** (alphabetic order), **"alpharank"** (). Default: **"rank"**.
 - **rank_vector**: Character vector holding the ranking system ordered from Highest rank to lowest. Default: **c("Domain","Phylum","Class","Order","Family","Genus","Species")**
 - **decrease_order** Boolean to invert order in sorting. Default: **FALSE**
 - **collapse_ranks**: Boolean to use only Ranks represented in the table. Default: **TRUE**
 - **ramp**: Character vector to represent a color gradient for the log2FC scale of values, from min to max. Default: Defaults to **c("blue","white","orange")**
+- **ramp2** Character vector to represent a 2 level color gradient for the crown arcs scale of values, from min to max. Default: c("red","blue")
 - **size_taxon_circo**: Size of plot annotation for the taxonomic IDs. Default: **4**
+- **crown_height** Crown arcs distance from last rank circle. Default: 0.2
 - **legend_height**: Height for legend bar (in pt). Default: **50**
 - **legend_width**: Width for legend bar (in pt). Default: **18**
 - **legend_title_size**: Legend title text size (in pt). Default: **15**
